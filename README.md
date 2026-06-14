@@ -1,6 +1,8 @@
 # xtfmbJ
 Fama-MacBeth (1973) Two-Step procedure Use xtfmbJ With STATA 19
 
+https://www.youtube.com/watch?v=nc-4O4YjM50
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
